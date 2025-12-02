@@ -1,0 +1,1016 @@
+[
+  {
+    "q": "O que são máquinas simples?",
+    "a": [
+      "Objetos que geram eletricidade",
+      "Ferramentas que facilitam o trabalho humano",
+      "Equipamentos que produzem calor",
+      "Máquinas movidas por combustível"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual das opções é um exemplo de máquina simples?",
+    "a": [
+      "Computador",
+      "Roda",
+      "Furadeira elétrica",
+      "Motor a combustão"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que define os três tipos de alavancas?",
+    "a": [
+      "Tamanho do braço",
+      "Posição do ponto fixo, força e resistência",
+      "Material usado",
+      "Velocidade do movimento"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Em qual tipo de alavanca o ponto fixo fica entre a força e a resistência?",
+    "a": [
+      "Interfixa",
+      "Interpotente",
+      "Inter-resistente",
+      "Nenhuma"
+    ],
+    "c": 0
+  },
+  {
+    "q": "Em qual tipo de alavanca a resistência fica entre o ponto fixo e a força?",
+    "a": [
+      "Interfixa",
+      "Interpotente",
+      "Inter-resistente",
+      "Todas"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual é um exemplo de alavanca no corpo humano?",
+    "a": [
+      "Antebraço",
+      "Rótula",
+      "Coluna",
+      "Ombro"
+    ],
+    "c": 0
+  },
+  {
+    "q": "Para que servem roldanas?",
+    "a": [
+      "Aumentar a temperatura",
+      "Facilitar levantar cargas",
+      "Diminuir o atrito",
+      "Armazenar energia"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual tipo de roldana muda a direção da força mas não reduz o esforço?",
+    "a": [
+      "Fixa",
+      "Móvel",
+      "Dupla",
+      "Elétrica"
+    ],
+    "c": 0
+  },
+  {
+    "q": "Qual tipo de roldana reduz o esforço necessário?",
+    "a": [
+      "Fixa",
+      "Móvel",
+      "Elétrica",
+      "Automática"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que é um plano inclinado?",
+    "a": [
+      "Superfície curva",
+      "Superfície inclinada para reduzir esforço",
+      "Máquina elétrica",
+      "Objeto que aumenta força"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Uma rampa é exemplo de que máquina simples?",
+    "a": [
+      "Alavanca",
+      "Polia",
+      "Plano inclinado",
+      "Engrenagem"
+    ],
+    "c": 2
+  },
+  {
+    "q": "O que são máquinas térmicas?",
+    "a": [
+      "Máquinas que produzem luz",
+      "Máquinas que transformam calor em trabalho",
+      "Máquinas que funcionam sem energia",
+      "Máquinas que esfriam o ambiente"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Um dos princípios das máquinas térmicas é:",
+    "a": [
+      "Usar apenas energia solar",
+      "Transferir calor de um corpo frio para quente",
+      "Realizar trabalho usando calor",
+      "Aumentar a massa dos objetos"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual é um exemplo de máquina térmica?",
+    "a": [
+      "Aspirador",
+      "Refrigerador",
+      "Motor a combustão",
+      "Liquidificador"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Onde encontramos um motor a combustão no cotidiano?",
+    "a": [
+      "Lâmpadas",
+      "Geladeiras",
+      "Automóveis",
+      "Ventiladores"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Como as máquinas térmicas influenciaram a 1ª Revolução Industrial?",
+    "a": [
+      "Diminuíram o transporte",
+      "Aumentaram a produção e a velocidade das viagens",
+      "Aumentaram o uso de animais",
+      "Reduziram o comércio"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que são combustíveis renováveis?",
+    "a": [
+      "Que nunca acabam",
+      "Que se regeneram em pouco tempo",
+      "Feitos apenas de petróleo",
+      "Produzidos em fábricas"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual é um combustível renovável?",
+    "a": [
+      "Carvão mineral",
+      "Gás natural",
+      "Etanol",
+      "Diesel"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual é uma vantagem dos combustíveis não renováveis?",
+    "a": [
+      "Poluem pouco",
+      "São infinitos",
+      "São baratos e eficientes",
+      "Se regeneram rápido"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual é uma desvantagem dos combustíveis não renováveis?",
+    "a": [
+      "Baixa energia",
+      "Poluem o ambiente",
+      "Só existem no Brasil",
+      "Não podem ser transportados"
+    ],
+    "c": 1
+  }
+  ,
+  {
+    "q": "Qual é o principal papel da Floresta Amazônica na regulação do clima global?",
+    "a": [
+      "Aumentar a temperatura",
+      "Produzir ventos",
+      "Regular o clima e liberar umidade",
+      "Reduzir a chuva no Brasil"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual das opções é uma planta típica da Floresta Amazônica?",
+    "a": [
+      "Pinheiro",
+      "Vitória-régia",
+      "Cacto mandacaru",
+      "Capim-limão"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual das opções é um animal típico da Floresta Amazônica?",
+    "a": [
+      "Lobo-guará",
+      "Onça-pintada",
+      "Capivara",
+      "Pinguim"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Como a densa vegetação da Amazônia afeta a entrada de luz solar no solo da floresta?",
+    "a": [
+      "Chove pouco",
+      "A vegetação é aberta",
+      "A copa das árvores bloqueia a luz",
+      "O sol é fraco na região"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Quais são as principais características do clima do Cerrado?",
+    "a": [
+      "Frio o ano todo",
+      "Pouca chuva",
+      "Duas estações bem definidas",
+      "Umidade extrema"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Por que o Cerrado é considerado um bioma vulnerável?",
+    "a": [
+      "Porque o solo é muito fértil",
+      "Por causa do desmatamento e das queimadas",
+      "Porque há excesso de chuva",
+      "Porque o clima é muito frio"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual das opções é uma planta típica do Cerrado?",
+    "a": [
+      "Araucária",
+      "Ipê-amarelo",
+      "Bromélia",
+      "Palmeira-juçara"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual das opções é um animal típico do Cerrado?",
+    "a": [
+      "Tartaruga-da-Amazônia",
+      "Lobo-guará",
+      "Jacaré-do-pantanal",
+      "Arara-azul-grande"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que caracteriza a vegetação da Caatinga?",
+    "a": [
+      "Ser densa e úmida",
+      "Ser baixa e adaptada à seca",
+      "Ser formada apenas por árvores altas",
+      "Ser rica em musgos"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Quais são os principais desafios ambientais enfrentados pela Caatinga?",
+    "a": [
+      "Frio intenso",
+      "Neve e gelo",
+      "Seca prolongada",
+      "Excesso de enchentes"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual das opções é uma planta típica da Caatinga?",
+    "a": [
+      "Vitória-régia",
+      "Mandacaru",
+      "Araucária",
+      "Capim-dourado"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual das opções é um animal típico da Caatinga?",
+    "a": [
+      "Tatu-bola",
+      "Onça-pintada",
+      "Tucano",
+      "Anta"
+    ],
+    "c": 0
+  },
+  {
+    "q": "Como o ciclo de cheias e secas influencia a vida no Pantanal?",
+    "a": [
+      "Diminui a quantidade de animais",
+      "Impede a reprodução das espécies",
+      "Organiza a vida e os movimentos das espécies",
+      "Aumenta a desertificação"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual das opções é uma planta comum do Pantanal?",
+    "a": [
+      "Jacarandá",
+      "Aguapé",
+      "Mandacaru",
+      "Cana-de-açúcar"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual das opções é um animal típico do Pantanal?",
+    "a": [
+      "Pinguim",
+      "Lince",
+      "Jacaré-do-pantanal",
+      "Peixe-boi"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Quais são as principais características da vegetação da Mata Atlântica?",
+    "a": [
+      "Ser rala e seca",
+      "Ter baixa diversidade",
+      "Ser densa e muito úmida",
+      "Ser composta apenas por arbustos"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Por que a Mata Atlântica é considerada um dos biomas mais ameaçados do mundo?",
+    "a": [
+      "Porque tem solos pobres",
+      "Porque o clima é frio",
+      "Por causa do desmatamento urbano e agrícola",
+      "Porque não tem animais suficientes"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual das opções é uma planta típica da Mata Atlântica?",
+    "a": [
+      "Pinheiro-do-paraná",
+      "Samambaiaçu",
+      "Babosa",
+      "Aroeira"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual das opções é um animal típico da Mata Atlântica?",
+    "a": [
+      "Mico-leão-dourado",
+      "Urso-panda",
+      "Antílope",
+      "Polvo-gigante"
+    ],
+    "c": 0
+  },
+  {
+    "q": "Qual das opções é um animal encontrado no Parque Nacional da Serra do Itajaí?",
+    "a": [
+      "Panda-vermelho",
+      "Tucano-de-bico-verde",
+      "Lobo-guará",
+      "Arara-azul-pequena"
+    ],
+    "c": 1
+  }
+  ,
+  {
+    "q": "Como a vegetação do Pampa se diferencia de outros biomas brasileiros?",
+    "a": [
+      "Possui árvores muito altas",
+      "É formada principalmente por campos e gramíneas",
+      "Tem vegetação de clima frio e úmido",
+      "É composta por plantas espinhosas"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Quais são os principais desafios ambientais enfrentados pelo Pampa?",
+    "a": [
+      "Tempestades tropicais",
+      "Congelamento do solo",
+      "Expansão agrícola e pecuária",
+      "Seca extrema anual"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual das opções é uma planta típica do Pampa?",
+    "a": [
+      "Mandacaru",
+      "Capim-forquilha",
+      "Bromélia",
+      "Araucária"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual das opções é um animal típico do Pampa?",
+    "a": [
+      "Tatu-bola",
+      "Onça-pintada",
+      "Veado-campeiro",
+      "Jacaré-do-pantanal"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Quais são as principais funções ecológicas dos manguezais?",
+    "a": [
+      "Reduzir a umidade do ar",
+      "Proteger o litoral e servir de berçário para espécies marinhas",
+      "Aumentar a salinidade dos rios",
+      "Produzir areia para praias"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual das opções é uma planta típica dos manguezais?",
+    "a": [
+      "Pinheiro-do-paraná",
+      "Mangue-vermelho",
+      "Capim-dourado",
+      "Araucária"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual das opções é um animal típico dos manguezais?",
+    "a": [
+      "Pinguim",
+      "Caranguejo-uçá",
+      "Lobo-guará",
+      "Anta"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Por que os manguezais são considerados ecossistemas tão importantes para a biodiversidade marinha?",
+    "a": [
+      "Porque não possuem predadores",
+      "Porque são áreas de desova e crescimento de peixes",
+      "Porque produzem gelo",
+      "Porque impedem a formação de ondas"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Como os manguezais ajudam a proteger as áreas costeiras?",
+    "a": [
+      "Aumentando a força dos ventos",
+      "Absorvendo e reduzindo a energia das ondas",
+      "Criando dunas artificiais",
+      "Aumentando a erosão"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que permite que as plantas do manguezal sobrevivam em áreas com água salgada?",
+    "a": [
+      "Folhas muito grandes",
+      "Raízes aéreas adaptadas ao sal",
+      "Troncos ocos",
+      "Sementes subterrâneas"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que são abalos sísmicos e terremotos e o que os provoca?",
+    "a": [
+      "Ventos fortes provocados por ciclones",
+      "Movimentos das placas tectônicas",
+      "Ondas gigantes formadas no oceano",
+      "Mudanças no clima da região"
+    ],
+    "c": 1
+  },
+  {
+    "q": "O que é um maremoto?",
+    "a": [
+      "Uma chuva muito intensa",
+      "Uma onda gerada por vento forte",
+      "Um tremor no fundo do mar",
+      "Uma erupção de neve no oceano"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Como um maremoto pode impactar o ambiente marinho e costeiro?",
+    "a": [
+      "Aumentando a salinidade dos corais",
+      "Provocando ondas destrutivas",
+      "Reduzindo a temperatura da água",
+      "Aumentando a velocidade das correntes de ar"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual é a diferença entre um maremoto e um tsunami?",
+    "a": [
+      "O tsunami ocorre no deserto",
+      "O maremoto é terrestre",
+      "O tsunami é a onda gerada pelo maremoto",
+      "O maremoto é causado pelo vento"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual é um impacto ambiental causado por tsunamis?",
+    "a": [
+      "Aumento da fertilidade do solo",
+      "Resfriamento do oceano",
+      "Destruição da vegetação costeira",
+      "Criação de novos rios"
+    ],
+    "c": 2
+  },
+  {
+    "q": "O que é o vulcanismo?",
+    "a": [
+      "O movimento dos ventos",
+      "A formação de montanhas de gelo",
+      "A liberação de magma e gases no interior da Terra",
+      "A queda de meteoros"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Como o vulcanismo pode afetar a superfície da Terra?",
+    "a": [
+      "Criando ilhas e novas rochas",
+      "Aumentando a chuva",
+      "Reduzindo a erosão",
+      "Diminuindo o número de montanhas"
+    ],
+    "c": 0
+  },
+  {
+    "q": "Qual é um impacto ambiental comum das erupções vulcânicas?",
+    "a": [
+      "Aumento da oxigenação dos rios",
+      "Liberação de cinzas na atmosfera",
+      "Queda da temperatura do solo",
+      "Formação de gelo polar"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual é o impacto ambiental comum entre furacões, ciclones e tufões?",
+    "a": [
+      "Destruição de florestas e cidades",
+      "Aumento da umidade dos desertos",
+      "Formação de rochas",
+      "Redução do nível do mar"
+    ],
+    "c": 0
+  },
+  {
+    "q": "Como os tornados afetam o ambiente natural e humano?",
+    "a": [
+      "Aumentando a fertilidade do solo",
+      "Gerando ventos circulares que destroem construções",
+      "Criando ilhas no oceano",
+      "Diminuindo a força dos rios"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual é a diferença entre deslizamentos de terra e avalanches?",
+    "a": [
+      "As avalanches acontecem em desertos",
+      "Os deslizamentos ocorrem com neve e gelo",
+      "As avalanches envolvem neve e os deslizamentos envolvem solo e rochas",
+      "Ambos acontecem apenas no mar"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Como as secas podem provocar a degradação do solo?",
+    "a": [
+      "Aumentando a quantidade de nutrientes",
+      "Fazendo o solo desmoronar pela falta de água",
+      "Aumentando a infiltração da chuva",
+      "Fazendo crescer mais vegetação"
+    ],
+    "c": 1
+  }
+  ,
+  {
+    "q": "Como as inundações afetam o ambiente e as áreas urbanas?",
+    "a": [
+      "Aumentando a umidade dos desertos",
+      "Carregando poluentes e destruindo estruturas",
+      "Formando novas ilhas",
+      "Aumentando a quantidade de gelo"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Como as queimadas naturais podem impactar os ecossistemas?",
+    "a": [
+      "Diminuindo a biodiversidade e destruindo habitats",
+      "Aumentando a umidade do ar",
+      "Fortalecendo o solo rapidamente",
+      "Reduzindo a erosão das encostas"
+    ],
+    "c": 0
+  },
+  {
+    "q": "O que é o efeito estufa e como ele é intensificado pelo aquecimento global?",
+    "a": [
+      "Aumento da neve no planeta",
+      "Acúmulo de gases que retêm calor na atmosfera",
+      "Redução dos gases atmosféricos",
+      "Diminuição da temperatura da Terra"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Por que os vírus precisam de uma célula hospedeira para se reproduzirem?",
+    "a": [
+      "Porque fabricam seu próprio ATP",
+      "Porque não possuem organelas para replicar o material genético",
+      "Porque crescem apenas em ambientes secos",
+      "Porque possuem núcleo funcional"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual vírus é o agente causal da gripe?",
+    "a": [
+      "Vírus da dengue",
+      "Vírus Influenza",
+      "Vírus HIV",
+      "Vírus da hepatite A"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual vírus é o agente causal da dengue?",
+    "a": [
+      "Flavivírus",
+      "Paramixovírus",
+      "Retrovírus",
+      "Lentivírus"
+    ],
+    "c": 0
+  },
+  {
+    "q": "O que diferencia as bactérias das células humanas (eucarióticas)?",
+    "a": [
+      "Bactérias têm núcleo organizado",
+      "Bactérias são procariontes sem núcleo definido",
+      "Bactérias possuem organelos membranosos complexos",
+      "Bactérias realizam fotossíntese apenas"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Como as bactérias são classificadas de forma geral?",
+    "a": [
+      "Por cor da membrana",
+      "Por tamanho do núcleo",
+      "Por forma, arranjo e características bioquímicas",
+      "Por temperatura apenas"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual é a diferença principal entre bactérias Gram-positivas e Gram-negativas?",
+    "a": [
+      "Gram-positivas perdem a coloração",
+      "Gram-negativas têm parede mais espessa de peptidoglicano",
+      "Gram-positivas têm parede mais espessa de peptidoglicano e retêm cristal violeta",
+      "Gram-negativas não possuem membrana celular"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual bactéria causa a tuberculose?",
+    "a": [
+      "Escherichia coli",
+      "Mycobacterium tuberculosis",
+      "Staphylococcus aureus",
+      "Salmonella enterica"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual bactéria é frequentemente responsável por intoxicação alimentar por contaminação de alimentos?",
+    "a": [
+      "Mycobacterium leprae",
+      "Vibrio cholerae",
+      "Salmonella enterica",
+      "Plasmodium falciparum"
+    ],
+    "c": 2
+  },
+  {
+    "q": "O que são protozoários?",
+    "a": [
+      "Fungos unicelulares com parede de quitina",
+      "Vírus com cápside proteica",
+      "Organismos unicelulares eucarióticos, muitas vezes móveis",
+      "Bactérias que vivem no intestino"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Como os protozoários podem ser classificados segundo a locomoção?",
+    "a": [
+      "Vírus, bactérias, fungos",
+      "Flagelados, ameboides, ciliados e esporozoários",
+      "Aeróbios e anaeróbios",
+      "Gram-positivos e Gram-negativos"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual protozoário causa malária?",
+    "a": [
+      "Trypanosoma cruzi",
+      "Entamoeba histolytica",
+      "Plasmodium (esporozoário)",
+      "Giardia lamblia"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Quais são os principais tipos de fungos causadores de doenças em humanos?",
+    "a": [
+      "Vírus, bactérias e protozoários",
+      "Leveduras e dermatófitos e bolores",
+      "Algas, líquenes e musgos",
+      "Platelmintos e nematelmintos"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual fungo é conhecido por causar candidíase?",
+    "a": [
+      "Candida albicans",
+      "Aspergillus niger",
+      "Trichophyton rubrum",
+      "Plasmodium vivax"
+    ],
+    "c": 0
+  },
+  {
+    "q": "Qual é a diferença principal entre platelmintos e nematelmintos?",
+    "a": [
+      "Platelmintos são cilíndricos; nematelmintos são achatados",
+      "Platelmintos são achatados; nematelmintos têm corpo cilíndrico e pseudoceloma",
+      "Ambos têm sistema circulatório completo",
+      "Nematelmintos são sempre microscópicos"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual verme tem ciclo de vida que inclui estágio de ovo no solo e infecção por ingestão (ascaridíase)?",
+    "a": [
+      "Schistosoma mansoni",
+      "Ascaris lumbricoides",
+      "Taenia solium",
+      "Ancylostoma duodenale"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual doença tem ciclo que envolve caramujos de água doce como hospedeiro intermediário?",
+    "a": [
+      "Ascaridíase",
+      "Esquistossomose (Schistosoma mansoni)",
+      "Teníase por Taenia saginata",
+      "Giardíase"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Como a água ou o solo contaminado favorece a transmissão de parasitas como Ascaris ou Schistosoma?",
+    "a": [
+      "Porque elimina os ovos imediatamente",
+      "Porque permite que ovos ou larvas atinjam hospedeiros humanos por ingestão ou penetração",
+      "Porque torna os parasitas inofensivos",
+      "Porque reduz a quantidade de vetores"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual é uma medida de prevenção eficaz contra doenças transmitidas por água?",
+    "a": [
+      "Uso de protetor solar",
+      "Consumo de água fervida ou tratada e saneamento básico",
+      "Dormir com janela aberta",
+      "Comer alimentos crus sem lavar"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual agente é responsável pela giardíase?",
+    "a": [
+      "Giardia lamblia (protozoário)",
+      "Staphylococcus aureus (bactéria)",
+      "Candida albicans (fungo)",
+      "Taenia solium (platelminto)"
+    ],
+    "c": 0
+  },
+  {
+    "q": "Micro-organismos patogênicos resistentes aos antibióticos são:",
+    "a": [
+      "Sempre vírus",
+      "Bactérias que adquiriram resistência pelo uso inadequado de antibióticos",
+      "Facilmente eliminados por antibióticos",
+      "Mais comuns em alimentos frescos"
+    ],
+    "c": 1
+  }
+  ,
+  {
+    "q": "O que é a atmosfera terrestre?",
+    "a": [
+      "A camada rochosa da Terra",
+      "A camada gasosa que envolve o planeta",
+      "O conjunto de rios e mares",
+      "O núcleo terrestre"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual é a função principal da atmosfera terrestre?",
+    "a": [
+      "Aumentar a temperatura indefinidamente",
+      "Proteger a Terra e manter condições adequadas de vida",
+      "Produzir luz própria",
+      "Criar oceanos"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Quais são as cinco camadas da atmosfera?",
+    "a": [
+      "Litosfera, hidrosfera, biosfera, criosfera, magnetosfera",
+      "Crosta, manto, núcleo interno, núcleo externo, mesnosfera",
+      "Troposfera, estratosfera, mesosfera, termosfera e exosfera",
+      "Infracamadas, subcamadas, intercamadas, hipercamadas, metacamadas"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual camada da atmosfera é onde ocorrem os fenômenos climáticos?",
+    "a": [
+      "Exosfera",
+      "Termosfera",
+      "Mesosfera",
+      "Troposfera"
+    ],
+    "c": 3
+  },
+  {
+    "q": "Qual é uma característica importante da estratosfera?",
+    "a": [
+      "É onde ocorre a formação dos ventos solares",
+      "É onde se localiza a camada de ozônio",
+      "É onde acontecem os terremotos",
+      "Possui grandes quantidades de magma"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual gás é o mais abundante no ar atmosférico?",
+    "a": [
+      "Oxigênio",
+      "Dióxido de carbono",
+      "Nitrogênio",
+      "Metano"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Qual é a importância do oxigênio na atmosfera?",
+    "a": [
+      "Permite a respiração da maioria dos seres vivos",
+      "Resfria a superfície terrestre",
+      "Produz luz natural",
+      "Bloqueia totalmente a radiação UV"
+    ],
+    "c": 0
+  },
+  {
+    "q": "Como as erupções vulcânicas podem alterar a composição do ar?",
+    "a": [
+      "Liberando gases e cinzas que podem poluir e resfriar o clima",
+      "Produzindo somente oxigênio puro",
+      "Reduzindo o nitrogênio do planeta",
+      "Fazendo desaparecer a umidade"
+    ],
+    "c": 0
+  },
+  {
+    "q": "Por que o efeito estufa é necessário para a vida?",
+    "a": [
+      "Porque resfria a Terra",
+      "Porque mantém a temperatura adequada ao impedir que todo o calor escape",
+      "Porque cria montanhas",
+      "Porque reduz o nível do mar"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Quais gases contribuem para o efeito estufa?",
+    "a": [
+      "Oxigênio e hidrogênio",
+      "Nitrogênio e hélio",
+      "CO2, metano e vapor d'água",
+      "Argônio e xenônio"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Como as atividades humanas intensificam o efeito estufa?",
+    "a": [
+      "Aumentando a emissão de gases poluentes",
+      "Reduzindo o uso de combustíveis fósseis",
+      "Reflorestando áreas urbanas",
+      "Diminuindo o CO2 atmosférico"
+    ],
+    "c": 0
+  },
+  {
+    "q": "O que é a camada de ozônio?",
+    "a": [
+      "Uma camada de gelo",
+      "Uma camada gasosa que filtra radiação UV",
+      "Uma camada de oxigênio líquido",
+      "Uma camada de nuvens"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Qual é a função da camada de ozônio?",
+    "a": [
+      "Aumentar a luz solar que chega à Terra",
+      "Absorver grande parte da radiação ultravioleta prejudicial",
+      "Produzir vento",
+      "Criar tempestades"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Quais substâncias são responsáveis por destruir a camada de ozônio?",
+    "a": [
+      "Vapor d'água",
+      "CO2",
+      "CFCs",
+      "Metano natural"
+    ],
+    "c": 2
+  },
+  {
+    "q": "Como o Protocolo de Montreal ajudou na recuperação da camada de ozônio?",
+    "a": [
+      "Aumentando o uso de CFCs",
+      "Proibindo substâncias destruidoras do ozônio",
+      "Diminuindo o uso de oxigênio",
+      "Impedindo viagens aéreas"
+    ],
+    "c": 1
+  },
+  {
+    "q": "Por que a recuperação da camada de ozônio é lenta?",
+    "a": [
+      "Porque a química atmosférica é lenta e os CFCs permanecem muito tempo no ar",
+      "Porque a Terra gira rápido demais",
+      "Porque há pouco nitrogênio na atmosfera",
+      "Porque os vulcões liberam ozônio"
+    ],
+    "c": 0
+  }
+]
